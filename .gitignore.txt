@@ -1,0 +1,4 @@
+chat.db
+uploads/
+invite.txt
+__pycache__/
