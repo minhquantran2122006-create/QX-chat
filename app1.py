@@ -13,7 +13,7 @@ from wsgiref.simple_server import make_server, WSGIServer
 from kho import KhoError
 import chinh_ta, sua_van_ban, tienlen, van_ban
 
-APP_VERSION = "2026.12.26.2"       # số phiên bản: cap_nhat.py dùng để biết bản nào mới hơn
+APP_VERSION = "2026.12.26.3"       # số phiên bản: cap_nhat.py dùng để biết bản nào mới hơn
 LOCAL = False                     # True khi chạy trực tiếp trên máy (python app1.py): đặt mật khẩu quản trị lần đầu không cần mã
 WEB_DIR = Path(__file__).resolve().parent / "web"   # giao diện
 BASE = Path(os.environ.get("CHAT_DATA") or Path(__file__).resolve().parent)   # nơi lưu dữ liệu (mặc định: cạnh tệp này)
@@ -45,7 +45,8 @@ RECOVERY_FILE = BASE / "recovery.txt"   # mã khôi phục của chủ web (tự
 INVITE_FILE = BASE / "invite.txt"   # mã mời: chủ web xem và đổi ngay trong ⋯ > Quản lý người dùng
 MAX_USER_STORAGE = 100 * 1024 * 1024    # mỗi người lưu tối đa 100 MB ảnh/video/tệp (PythonAnywhere miễn phí chỉ có 512 MB; gói trả phí thì tăng lên)
 KHO = None                       # kho dữ liệu ngoài (kho.py), wsgi.py gắn vào khi chạy trên Render
-MAX_TOTAL_STORAGE = (8 * 1024 if os.environ.get("KHO_URL") else 350) * 1024 * 1024   # cả web tối đa 350 MB (chừa chỗ cho chat.db), có kho ngoài thì 8 GB; chạy máy riêng thì đặt lại 20 GB
+SMALL_KHO = "supabase" in os.environ.get("KHO_URL", "")   # Supabase miễn phí: 1 GB, mỗi tệp 50 MB
+MAX_TOTAL_STORAGE = (800 if SMALL_KHO else 8 * 1024 if os.environ.get("KHO_URL") else 350) * 1024 * 1024   # cả web tối đa 350 MB (chừa chỗ cho chat.db), có kho ngoài thì 8 GB (Supabase 800 MB); chạy máy riêng thì đặt lại 20 GB
 MAX_NAME_FAILS = 50              # tổng số lần sai của một tên đăng nhập (từ mọi IP) trong 5 phút
 SESSION_SECONDS = 7 * 24 * 3600  # đăng nhập có hiệu lực 7 ngày
 MAX_FAILS, LOCK_SECONDS = 5, 300 # sai 5 lần (theo tên hoặc theo IP đăng ký) thì khóa 5 phút
@@ -63,8 +64,8 @@ DUMMY = (b"\0" * 16, b"\0" * 32)       # dùng để tốn thời gian như th�
 MAX_IMAGE = 6 * 1024 * 1024      # ảnh tối đa 6 MB (trình duyệt đã tự nén trước khi gửi)
 IMAGE_TYPES = {"jpg": "image/jpeg", "png": "image/png", "gif": "image/gif", "webp": "image/webp"}
 IMG_NAME = re.compile(r"[0-9a-f]{32}\.(jpg|png|gif|webp)")
-MAX_FILE = 50 * 1024 * 1024      # tệp đính kèm tối đa 50 MB (đổi ở đây và MAX_FILE_MB trong giao diện)
-MAX_VIDEO = 100 * 1024 * 1024    # video tối đa 100 MB (đổi ở đây và MAX_VIDEO_MB trong giao diện)
+MAX_FILE = (48 if SMALL_KHO else 50) * 1024 * 1024      # tệp đính kèm tối đa 50 MB (đổi ở đây và MAX_FILE_MB trong giao diện)
+MAX_VIDEO = (48 if SMALL_KHO else 100) * 1024 * 1024    # video tối đa 100 MB (đổi ở đây và MAX_VIDEO_MB trong giao diện)
 VIDEO_TYPES = {"mp4": "video/mp4", "webm": "video/webm", "mov": "video/quicktime"}
 VIDEO_NAME = re.compile(r"[0-9a-f]{32}\.(mp4|webm|mov)")
 VIDEO_URL_SECONDS = 6 * 3600     # link phát video có hiệu lực 6 giờ
@@ -1571,7 +1572,7 @@ def handle(env):
             return expired
         if path == "/api/me":
             boss = me == owner_name()
-            return 200, {"owner": boss, "resets": query("SELECT COUNT(*) FROM reset_requests")[0][0] if boss else 0}
+            return 200, {"owner": boss, "file": MAX_FILE >> 20, "video": MAX_VIDEO >> 20, "resets": query("SELECT COUNT(*) FROM reset_requests")[0][0] if boss else 0}
         if path == "/api/admin/invite":
             if me != owner_name():
                 return 403, {"error": "Chỉ chủ web mới có quyền này"}
