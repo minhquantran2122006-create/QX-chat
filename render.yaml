@@ -22,3 +22,5 @@ services:
         sync: false
       - key: KHO_KEY
         sync: false
+      - key: KHO_REGION           # chỉ cần cho Supabase, ví dụ ap-southeast-1
+        sync: false
