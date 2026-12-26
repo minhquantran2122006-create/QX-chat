@@ -21,11 +21,12 @@ class KhoError(Exception):
 
 class Bucket:
     """Gửi, lấy, xóa đối tượng qua giao thức S3 (chữ ký AWS v4)."""
-    def __init__(self, url, bucket, key_id, key):
+    def __init__(self, url, bucket, key_id, key, region=""):
         u = urlsplit(url if "://" in url else "https://" + url)
         self.secure, self.host, self.bucket, self.key_id, self.key = u.scheme != "http", u.netloc, bucket, key_id, key
+        self.root = u.path.rstrip("/")      # Supabase: /storage/v1/s3
         m = re.match(r"s3[.-]([a-z0-9-]+)\.", self.host)
-        self.region = m[1] if m else "auto" if "r2.cloudflarestorage" in self.host else "us-east-1"
+        self.region = region or (m[1] if m else "auto" if "r2.cloudflarestorage" in self.host else "us-east-1")
 
     def headers(self, method, path, query, digest, now=None):
         now = now or datetime.now(timezone.utc)
@@ -42,7 +43,7 @@ class Bucket:
 
     def call(self, method, name="", query=None, body=None, into=None):
         """body, into = đường dẫn tệp. Trả về (mã, đầu trả lời, nội dung). Tự thử lại khi mạng chập chờn."""
-        path = "/" + quote(self.bucket) + ("/" + quote(name, safe="/-_.~") if name else "")
+        path = self.root + "/" + quote(self.bucket) + ("/" + quote(name, safe="/-_.~") if name else "")
         q = "&".join(f"{quote(k, safe='-_.~')}={quote(str(v), safe='-_.~')}" for k, v in sorted((query or {}).items()))
         digest, size = hashlib.sha256(), 0
         if body:
@@ -271,4 +272,4 @@ def from_env(base):
         return None
     if not all(values):
         raise KhoError("Thiếu biến môi trường " + ", ".join(k for k, v in zip(keys, values) if not v))
-    return Kho(Bucket(*values), base)
+    return Kho(Bucket(*values, os.environ.get("KHO_REGION", "").strip()), base)
