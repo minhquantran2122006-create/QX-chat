@@ -1,4 +1,14 @@
-chat.db
+# Private data, never upload
+chat.db*
+*.db
+*.db-*
+invite.*
+owner.txt
+recovery.*
+ai_key*
 uploads/
-invite.txt
+backups/
 __pycache__/
+*.zip
+*.log
+.env
