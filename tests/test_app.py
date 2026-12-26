@@ -1,6 +1,6 @@
 """Kiểm thử tự động. Chạy từ thư mục dự án:  python3 -m unittest discover tests
 Dùng dữ liệu tạm, không đụng tới chat.db thật."""
-import contextlib, io, json, os, sqlite3, sys, tempfile, threading, time, unittest, urllib.error, urllib.request, zipfile
+import contextlib, io, json, os, re, sqlite3, sys, tempfile, threading, time, unittest, urllib.error, urllib.request, zipfile
 from pathlib import Path
 from urllib.parse import quote
 from wsgiref.simple_server import WSGIRequestHandler, make_server
@@ -775,8 +775,11 @@ class KhoDuLieu(unittest.TestCase):
             def run(self):
                 body = self.rfile.read(int(self.headers.get("Content-Length") or 0))
                 path, _, q = self.path.partition("?")
+                if not path.startswith("/storage/v1/s3/b"):
+                    return self.answer(400)
+                path = path[len("/storage/v1/s3"):]
                 name = path.split("/", 2)[2] if path.count("/") > 1 else ""
-                if down or not self.headers["Authorization"].startswith("AWS4-HMAC-SHA256 Credential=id/"):
+                if down or not re.match(r"AWS4-HMAC-SHA256 Credential=id/\d{8}/ap-southeast-1/s3/", self.headers["Authorization"]):
                     return self.answer(403, b"<Error><Code>AccessDenied</Code></Error>")
                 if not name:
                     return self.answer(200, ("<L>" + "".join(f"<Key>{k}</Key>" for k in box if k.startswith("ngay/")) + "</L>").encode())
@@ -801,7 +804,7 @@ class KhoDuLieu(unittest.TestCase):
 
     def server(self):
         self.dirs.append(tempfile.TemporaryDirectory())
-        return kho.Kho(kho.Bucket(f"http://127.0.0.1:{self.srv.server_port}", "b", "id", "key"), self.dirs[-1].name)
+        return kho.Kho(kho.Bucket(f"http://127.0.0.1:{self.srv.server_port}/storage/v1/s3/", "b", "id", "key", "ap-southeast-1"), self.dirs[-1].name)
 
     def write(self, k, text):
         with contextlib.closing(sqlite3.connect(k.base / "chat.db")) as con, con:
