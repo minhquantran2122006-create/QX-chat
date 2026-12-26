@@ -52,6 +52,8 @@ Render miễn phí cho web ngủ sau 15 phút không ai dùng và **xóa ổ đ�
 3. Bấm **Apply**, chờ vài phút. Mở tab **Environment** của web, chép giá trị `CHAT_RECOVERY`: đây là mã để đặt mật khẩu quản trị lần đầu, và để đặt lại khi quên.
 4. Mở địa chỉ `https://<tên web>.onrender.com`, đặt mật khẩu quản trị.
 
+**Dùng Supabase thay cho Backblaze** (đăng nhập bằng GitHub, 1 GB, mỗi tệp tối đa 50 MB, bị tạm dừng nếu cả tuần không ai dùng): tạo project ở https://supabase.com/dashboard, vào **Storage** tạo bucket không công khai, vào **Storage > S3** tạo access key. `KHO_URL` là dòng Endpoint đầy đủ (`https://....supabase.co/storage/v1/s3`), điền thêm `KHO_REGION` là dòng Region.
+
 Đẩy mã mới lên GitHub thì Render tự cập nhật web, dữ liệu giữ nguyên. Lần mở đầu sau khi web ngủ phải chờ khoảng 1 phút. Kho giữ thêm bản mỗi ngày trong 7 ngày (`ngay/...zip`); muốn quay lại ngày nào thì tải tệp đó về, đổi tên thành `du-lieu.zip` rồi tải lên lại lúc web đang tắt.
 
 ## Đưa lên PythonAnywhere
@@ -122,6 +124,7 @@ Giới hạn chung 50 lượt/người và 500 lượt/cả web trong 24 giờ (
 | `CHAT_INVITE` | Mã mời, thay cho `invite.txt` |
 | `CHAT_OWNER` | Tên tài khoản quản trị, tối đa 20 ký tự, thay cho `owner.txt` (đặt trước lần chạy đầu) |
 | `CHAT_RECOVERY` | Mã khôi phục cố định của chủ web, thay cho `recovery.txt` |
+| `KHO_REGION` | Vùng của kho, chỉ cần khi địa chỉ kho không ghi vùng (Supabase) |
 | `KHO_URL`, `KHO_BUCKET`, `KHO_KEY_ID`, `KHO_KEY` | Kho dữ liệu ngoài, bắt buộc khi máy chủ xóa ổ đĩa (Render miễn phí) |
 | `CHAT_HOST`, `CHAT_PORT` | Địa chỉ và cổng khi chạy trên máy (mặc định 127.0.0.1:8000) |
 | `CHAT_TURN_URL`, `CHAT_TURN_USER`, `CHAT_TURN_PASS` | Máy chủ TURN, cần khi gọi video không nối được qua 4G hoặc mạng công ty |
