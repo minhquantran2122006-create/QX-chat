@@ -15,7 +15,8 @@ let msgs = [], seen = {}, chatList = [], replyTo = null, jumpTo = 0;
 let tab = "chat", friendsData = {friends: [], incoming: [], outgoing: []}, allUsers = [];
 let knownIn = new Set(), knownOut = new Set(), firstFriends = true;
 const notified = {}, pending = [], blobs = new Map();
-const MAX_PENDING = 5, MAX_SIDE = 1600, MAX_FILE_MB = 50, MAX_VIDEO_MB = 100;
+const MAX_PENDING = 5, MAX_SIDE = 1600;
+let MAX_FILE_MB = 50, MAX_VIDEO_MB = 100;
 const VIDEO_MIME = ["video/mp4", "video/webm", "video/quicktime"];
 let soundOn = pref.get("sound") !== "off";
 // Nhớ mã mời: lưu trên thiết bị (localStorage) nếu người dùng tick; tự điền lại ở lần sau
@@ -1485,6 +1486,7 @@ $("postForm").onsubmit = async e => {
 // ---------- Quản lý người dùng (chủ web) ----------
 function checkOwner(){
   api("/api/me").then(r => {
+    MAX_FILE_MB = r.file || MAX_FILE_MB; MAX_VIDEO_MB = r.video || MAX_VIDEO_MB;
     $("adminBtn").hidden = !r.owner;
     $("adminBtn").textContent = "Quản lý người dùng" + (r.resets ? " (" + r.resets + " yêu cầu)" : "");
     $("menuBtn").classList.toggle("dot", r.resets > 0);
