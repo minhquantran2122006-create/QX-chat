@@ -2,7 +2,7 @@
 
 Web nhắn tin nội bộ, chạy bằng Python thuần (không cần cài thư viện). Dùng trên máy tính, điện thoại và cài được như ứng dụng.
 
-**Muốn dùng ngay:** xem địa chỉ web và tệp cho Windows ở mục [Releases](../../releases). Cần mã mời của quản trị viên để đăng ký.
+**Muốn dùng ngay:** mở https://qx-chat-kus0.onrender.com (lần đầu có thể chờ khoảng 1 phút). Máy Windows có thể tải `QX-Chat.exe` ở mục [Releases](../../releases). Cần mã mời của quản trị viên để đăng ký.
 **Muốn tự mở một web chat riêng:** bấm **Code > Download ZIP** rồi xem [Chạy thử trên máy](#chạy-thử-trên-máy), hoặc [Đưa lên Render](#đưa-lên-render).
 
 ## Tính năng
