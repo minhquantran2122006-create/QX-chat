@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#000000">
+<title>QX</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/web/icon-192.png?v={{v}}">
+<link rel="apple-touch-icon" href="/web/icon-192.png?v={{v}}">
+<link rel="stylesheet" href="/web/app.css?v={{v}}">
+</head>
+<body data-v="{{v}}">
+<svg hidden><symbol id="i-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7.2 1.9V9h5zM10.9 18.1l5.6-5.6-1.5-1.5-4.1 4.1-1.9-1.9-1.5 1.5z"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM10.9 7h2.2v3.9H17v2.2h-3.9V17h-2.2v-3.9H7v-2.2h3.9z"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5.5 3h13A3.5 3.5 0 0 1 22 6.5v11a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 2 17.500v-11A3.5 3.5 0 0 1 5.500 3zM8 6.700a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800zM5 17.200c0 .6.4 1 1 1h12c.8 0 1.300-.9.800-1.500l-3.500-4.900c-.4-.6-1.200-.6-1.600 0l-2.500 3.300-1.300-1.500c-.4-.5-1.100-.5-1.500 0L5.300 16.400c-.2.200-.3.500-.3.800z"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.500c.4 0 .8.300.9.700l1.300 4.100c.200.600.700 1.100 1.300 1.300l4 1.300c.9.300.9 1.600 0 1.900l-4 1.300c-.6.200-1.100.700-1.300 1.300l-1.300 4c-.3.900-1.600.9-1.900 0l-1.300-4c-.2-.6-.7-1.100-1.300-1.300l-4-1.300c-.9-.3-.9-1.600 0-1.900l4-1.300c.6-.2 1.100-.7 1.300-1.300L9 3.200c.200-.4.600-.7 1-.7zM18.500 15c.300 0 .5.200.6.500l.5 1.500c.1.300.3.500.6.600l1.500.5c.6.2.6 1 0 1.200l-1.500.5c-.3.100-.5.300-.6.600l-.5 1.500c-.2.600-1 .600-1.200 0l-.5-1.500c-.1-.3-.3-.5-.6-.6l-1.500-.5c-.6-.2-.6-1 0-1.200l1.500-.5c.3-.1.5-.3.6-.6l.5-1.500c.1-.3.300-.5.600-.5z"/></symbol><symbol id="i-smile" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM8.500 8a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3zM15.500 8a1.500 1.500 0 1 0 0 3 1.500 1.500 0 0 0 0-3zM7.300 13.500c-.5 0-.8.5-.7.9a5.600 5.600 0 0 0 10.800 0c.1-.4-.2-.9-.7-.9z"/></symbol><symbol id="i-plane" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4.300 3.300 20.800 11c.9.400.9 1.600 0 2L4.300 20.700c-.9.400-1.900-.5-1.600-1.400L4.600 13.600c.1-.4.400-.6.800-.7l8-.9-8-.9c-.4-.1-.7-.3-.8-.7L2.700 4.700c-.3-.9.700-1.800 1.600-1.400z"/></symbol><symbol id="i-like" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3.200 10h2.300c.7 0 1.200.5 1.200 1.200v8.600c0 .7-.5 1.200-1.200 1.200H3.200C2.500 21 2 20.500 2 19.800v-8.600C2 10.500 2.500 10 3.200 10zM8.300 11.300c0-.5.1-.9.400-1.300l3.600-6.300c.3-.6.8-1 1.500-1 1.600 0 2.700 1.500 2.300 3L15.300 8.800h4.200c1.600 0 2.800 1.400 2.500 3l-1.200 7c-.200 1.300-1.300 2.200-2.500 2.200h-7.200c-1.500 0-2.800-1.200-2.800-2.800z"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 2h6.200v5.300c0 1 .8 1.800 1.800 1.800h5V19a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3zM15 2.500 19.600 7.300H15zM8 13.200v1.700h8v-1.700zM8 16.700v1.700h5.500v-1.700z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a7.700 7.700 0 0 0-7.700 7.700c0 4.900 5 10 6.900 11.800.5.400 1.100.4 1.600 0 1.900-1.800 6.900-6.900 6.900-11.800A7.700 7.700 0 0 0 12 2zM12 6.700a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol><symbol id="i-video" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4.500 5h8A3.500 3.500 0 0 1 16 8.500v7a3.500 3.500 0 0 1-3.500 3.500h-8A3.500 3.500 0 0 1 1 15.500v-7A3.500 3.500 0 0 1 4.500 5zM17.500 10.300l3.900-2.700c.7-.5 1.600 0 1.600.8v7.200c0 .8-.9 1.300-1.600.8l-3.900-2.700z"/></symbol><symbol id="i-date" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 1.800c.6 0 1 .4 1 1V4h8V2.800a1 1 0 1 1 2 0V4h.500A3.500 3.500 0 0 1 22 7.500v11a3.500 3.500 0 0 1-3.500 3.500h-13A3.500 3.500 0 0 1 2 18.500v-11A3.500 3.500 0 0 1 5.500 4H6V2.800c0-.6.4-1 1-1zM4.500 10v8.500c0 .6.4 1 1 1h13c.6 0 1-.4 1-1V10zM7 12.300h3v3H7z"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10.500 2.500a8 8 0 1 0 4.700 14.500l4.300 4.300a1.300 1.300 0 0 0 1.800-1.800L17 15.200A8 8 0 0 0 10.500 2.500zM10.500 5a5.500 5.500 0 1 1 0 11 5.500 5.500 0 0 1 0-11z"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6.300a1.400 1.400 0 1 0 0 2.800 1.400 1.400 0 0 0 0-2.800zM10.800 10.800h2.400v6.700h-2.400z"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M9.500 2h5c.6 0 1.100.4 1.300 1l.3 1.200H20a1.100 1.100 0 1 1 0 2.300H4a1.100 1.100 0 1 1 0-2.300h3.900L8.200 3c.2-.6.700-1 1.300-1zM5.500 8h13l-.8 11.200a3 3 0 0 1-3 2.800H9.300a3 3 0 0 1-3-2.800zM9.300 11l.4 7.500h1.600L11 11zM13 11l-.3 7.500h1.600l.4-7.500z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.500C6.500 2.500 2 6.400 2 11.200c0 2.700 1.400 5.100 3.600 6.700v3.200c0 .7.7 1.100 1.300.8l3.200-1.800c.6.1 1.300.2 1.900.2 5.500 0 10-3.900 10-8.700S17.500 2.500 12 2.500zM7.500 9.200h9v1.900h-9zM7.500 12.600h6v1.900h-6z"/></symbol><symbol id="i-people" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M9 3a4.200 4.200 0 1 0 0 8.400A4.200 4.200 0 0 0 9 3zM1.500 18.500C1.500 15 4.900 12.900 9 12.900s7.500 2.100 7.500 5.600c0 1.400-1 2.200-2.300 2.200H3.800c-1.300 0-2.300-.8-2.300-2.200zM16.500 4.200a3.600 3.600 0 0 1 0 7.100c-.4 0-.8-.1-1.100-.2a6 6 0 0 0 0-6.700c.3-.1.7-.2 1.100-.2zM17 13.200c3.100.1 5.500 1.900 5.500 4.700 0 1.200-.9 1.900-2 1.900h-2.300c.2-.4.3-.9.300-1.400 0-2.100-.9-3.900-2.400-5.100z"/></symbol><symbol id="i-news" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 3h11a2.500 2.500 0 0 1 2.500 2.500V18a1 1 0 0 0 2 0V8h.500a1 1 0 0 1 1 1v9a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zM5.500 6.500v4.500h5V6.500zM12.500 7v1.600h3V7zM12.500 9.700v1.600h3V9.700zM5.500 13v1.600h10V13zM5.500 16v1.600h7V16z"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 20a5.500 5.500 0 0 1-1.200-10.900 6.500 6.500 0 0 1 12.500-.2A5.600 5.600 0 0 1 17.500 20z"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10.200 2h3.600l.6 2.600c.6.200 1.100.5 1.600.8l2.500-.8 1.800 3.100-1.900 1.800c.1.600.1 1.200 0 1.900l1.900 1.800-1.800 3.100-2.500-.8c-.5.300-1 .6-1.600.8l-.6 2.600h-3.600l-.6-2.600c-.6-.2-1.100-.5-1.600-.8l-2.500.8-1.800-3.100 1.900-1.800c-.1-.7-.1-1.300 0-1.900L3.700 7.700l1.800-3.100 2.500.8c.5-.3 1-.6 1.600-.8zM12 7.200a3.300 3.300 0 1 0 0 6.600 3.300 3.300 0 0 0 0-6.600z"/></symbol><symbol id="i-adduser" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M9.500 3a4.200 4.200 0 1 0 0 8.400 4.200 4.200 0 0 0 0-8.400zM2 18.500c0-3.500 3.400-5.600 7.500-5.600S17 15 17 18.500c0 1.400-1 2.200-2.300 2.200H4.300C3 20.700 2 19.900 2 18.500zM18 6h2v2.500h2.500v2H20V13h-2v-2.500h-2.500v-2H18z"/></symbol><symbol id="i-addgroup" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8 4a3.700 3.700 0 1 0 0 7.400A3.700 3.700 0 0 0 8 4zM1.500 17.800C1.500 14.700 4.400 13 8 13s6.500 1.700 6.500 4.800c0 1.200-.9 1.900-2 1.900h-9c-1.100 0-2-.7-2-1.900zM15.300 5.200a3.200 3.200 0 0 1 0 6.200 5.600 5.600 0 0 0 0-6.200zM16.200 13.300c.9.300 1.600.8 2.100 1.400h-1.200zM18.500 13h2v2.500H23v2h-2.500V20h-2v-2.500H16v-2h2.500z"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a3.700 3.700 0 0 1 3.700 3.700v5.600a3.700 3.700 0 1 1-7.400 0V5.700A3.700 3.700 0 0 1 12 2zM6 10.300c.6 0 1.100.5 1.100 1.100a4.900 4.900 0 0 0 9.800 0 1.100 1.100 0 1 1 2.200 0 7.100 7.100 0 0 1-6 7v1.500h2a1.100 1.100 0 1 1 0 2.200H8.900a1.100 1.100 0 1 1 0-2.200h2v-1.500a7.100 7.100 0 0 1-6-7c0-.6.5-1.100 1.100-1.100z"/></symbol><symbol id="i-poll" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4.500 3h15A2.500 2.500 0 0 1 22 5.500v13a2.500 2.500 0 0 1-2.500 2.500h-15A2.500 2.500 0 0 1 2 18.500v-13A2.500 2.500 0 0 1 4.500 3zM6 11.500V17h2.400v-5.500zM10.800 7v10h2.400V7zM15.600 9.500V17H18V9.500z"/></symbol><symbol id="i-pinned" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M14.800 2.300 21.700 9.200c.5.500.4 1.300-.2 1.600l-3.900 2.100-1.200 4.600c-.2.700-1 .9-1.500.4l-3.700-3.700-5.700 6.300-1.300.3.300-1.300 6.300-5.700L7.100 10c-.5-.5-.3-1.300.4-1.500l4.600-1.200 2.100-3.800c.2-.500 1-.7.6-1.200z"/></symbol><symbol id="i-mute" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M4 4.500 5.500 3 21 18.500 19.500 20l-2-2H4.500c-.9 0-1.300-1-.7-1.600L5.500 14.500V10c0-.9.2-1.700.5-2.500zM12 2.500a6.500 6.500 0 0 1 6.500 6.500v4.500l.6.6L8.700 3.700A6.500 6.500 0 0 1 12 2.500zM9.500 19.500h5a2.500 2.500 0 0 1-5 0z"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 4.300v15.400c0 .9 1 1.500 1.800 1l12-7.700c.7-.5.7-1.500 0-2l-12-7.700c-.8-.5-1.800.1-1.800 1z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 4h4.200v16H6zM13.800 4H18v16h-4.200z"/></symbol><symbol id="i-game" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.500 6h9A5.500 5.500 0 0 1 22 11.500l.9 4.700a2.900 2.900 0 0 1-5.200 2.200L15.800 16H8.200l-1.900 2.400a2.900 2.900 0 0 1-5.200-2.200l.9-4.700A5.500 5.500 0 0 1 7.500 6zM7.400 8.700v1.700H5.700v1.800h1.700v1.700h1.800v-1.700h1.700v-1.800H9.200V8.700zM15.200 8.800a1.150 1.150 0 1 0 0 2.300 1.150 1.150 0 0 0 0-2.300zM17.600 11.300a1.150 1.150 0 1 0 0 2.300 1.150 1.150 0 0 0 0-2.300z"/></symbol></svg>
+<form id="auth">
+  <h1>QX<span class="cur">_</span></h1>
+  <p class="sub">Kênh liên lạc nội bộ bảo mật</p>
+  <div id="setupNote" hidden><b>Tạo tài khoản quản trị</b><span>Đây là lần chạy đầu tiên. Hãy đặt mật khẩu cho quản trị viên: từ 8 ký tự, có cả chữ và số, không dấu.</span><span id="setupTemp" hidden>⚠️ Web chưa nối kho dữ liệu: tài khoản và tin nhắn sẽ mất mỗi khi máy chủ ngủ. Hãy điền 4 biến KHO_ trong Render trước.</span></div>
+  <input id="name" placeholder="Tên đăng nhập" maxlength="20" autocomplete="username" required>
+  <input id="password" type="password" placeholder="Mật khẩu" maxlength="100" autocomplete="current-password" required>
+  <input id="setupCode" placeholder="Mã khôi phục (CHAT_RECOVERY hoặc recovery.txt)" maxlength="80" autocomplete="off" hidden>
+  <div id="regFields" hidden>
+    <input id="password2" type="password" placeholder="Nhập lại mật khẩu (từ 8 ký tự, có chữ và số)" maxlength="100" autocomplete="new-password">
+    <input id="fullname" placeholder="Họ và tên" maxlength="50" autocomplete="name">
+    <input id="phone" type="tel" placeholder="Số điện thoại (0912345678)" maxlength="16" autocomplete="tel">
+    <input id="hometown" placeholder="Quê quán (xã/phường, tỉnh/thành)" maxlength="60">
+    <input id="unit" placeholder="Đơn vị (lớp, phòng ban, công ty...)" maxlength="60">
+    <input id="invite" placeholder="Mã mời" autocomplete="off">
+    <label class="chk"><input id="remInvite" type="checkbox"> Nhớ mã mời trên thiết bị này</label>
+    <p class="sub">SĐT và quê quán chỉ hiện với bạn bè của bạn.</p>
+  </div>
+  <label class="chk"><input id="remLogin" type="checkbox" checked> Giữ đăng nhập trên thiết bị này</label>
+  <button id="authBtn">Đăng nhập</button>
+  <button id="modeBtn" type="button" class="ghost">Chưa có tài khoản? Đăng ký</button>
+  <button id="forgotBtn" type="button">Quên mật khẩu?</button>
+  <p id="error"></p>
+</form>
+<div id="app" hidden>
+  <nav id="rail" aria-label="Chức năng">
+    <button id="myProfile" type="button" class="rb meb" title="Hồ sơ của tôi" aria-label="Hồ sơ của tôi"><span id="meAv"></span></button>
+    <button id="tabChat" type="button" class="rb active"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg><span class="lb">Tin nhắn</span><span id="chatBadge" class="badge" hidden></span></button>
+    <button id="tabFr" type="button" class="rb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-people"/></svg><span class="lb">Danh bạ</span><span id="frBadge" class="badge" hidden></span></button>
+    <button id="feedBtn" type="button" class="rb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-news"/></svg><span class="lb">Nhật ký</span></button>
+    <button id="gameBtn" type="button" class="rb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-game"/></svg><span class="lb">Trò chơi</span></button>
+    <button id="cloudBtn" type="button" class="rb"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cloud"/></svg><span class="lb">Cloud</span></button>
+    <span class="gap"></span>
+    <button id="menuBtn" type="button" class="rb" aria-expanded="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gear"/></svg><span class="lb">Cài đặt</span></button>
+    <div id="menu" class="pop" hidden>
+      <b id="meName"></b>
+      <button id="menuProfile" type="button">Hồ sơ của tôi</button>
+      <button id="bell" type="button" hidden>Bật thông báo trình duyệt</button>
+      <button id="snd" type="button"></button>
+      <button id="install" type="button" hidden>Cài ứng dụng</button>
+      <button id="adminBtn" type="button" hidden>Quản lý người dùng</button>
+      <button id="logout" type="button">Đăng xuất</button>
+    </div>
+  </nav>
+  <aside>
+    <div id="sideTop">
+      <label id="sideSearch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg><input id="sideFind" type="search" placeholder="Tìm kiếm" aria-label="Tìm bạn bè, nhóm" autocomplete="off"></label>
+      <button id="addBtn" type="button" class="ib" title="Thêm bạn" aria-label="Thêm bạn"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-adduser"/></svg></button>
+      <button id="newGroup" type="button" class="ib" title="Tạo nhóm chat" aria-label="Tạo nhóm chat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-addgroup"/></svg></button>
+    </div>
+    <div id="chips"><button type="button" data-f="all" class="active">Tất cả</button><button type="button" data-f="unread">Chưa đọc</button><button type="button" data-f="group">Nhóm</button></div>
+    <div id="users"></div>
+    <div id="friends" hidden>
+      <form id="addForm">
+        <input id="addName" placeholder="Nhập tên để kết bạn" maxlength="20" autocomplete="off">
+        <button>＋</button>
+      </form>
+      <p id="frMsg"></p>
+      <div id="frList"></div>
+    </div>
+  </aside>
+  <main id="main">
+    <header class="bar">
+      <button type="button" class="ib back" aria-label="Quay lại">‹</button>
+      <span id="headAv"></span>
+      <div class="ttl"><h2 id="title"></h2><small id="status"></small></div>
+      <button id="roomBtn" type="button" class="ib" title="Gọi video" aria-label="Mở phòng gọi video"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-video"/></svg></button>
+      <button id="findBtn" type="button" class="ib" title="Tìm tin nhắn" aria-label="Tìm tin nhắn"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg></button>
+      <button id="clearBtn" type="button" class="ib" title="Xóa cuộc trò chuyện này" aria-label="Xóa cuộc trò chuyện này" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trash"/></svg></button>
+      <button id="infoBtn" type="button" class="ib" title="Thông tin" aria-label="Thông tin cuộc trò chuyện"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg></button>
+    </header>
+    <button id="newVer" type="button" hidden>App vừa có bản mới. Bấm để tải lại</button>
+    <div id="care" hidden>Cần người thật lắng nghe? <a href="tel:0963061414">Ngày Mai 096 306 1414</a> · <a href="tel:111">111</a> (trẻ em) · <a href="tel:115">115</a> (cấp cứu)</div>
+    <div id="pinBar" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pinned"/></svg><div><b id="pinWho"></b><span id="pinText"></span></div><button id="pinMore" type="button" class="ghost sm" hidden></button><button id="pinX" type="button" class="ib" title="Bỏ ghim" aria-label="Bỏ ghim">✕</button></div>
+    <div id="net" hidden>Mất kết nối, đang thử lại...</div>
+    <div id="find" hidden>
+      <form id="findForm"><input id="findText" type="search" placeholder="Tìm trong cuộc trò chuyện (không cần dấu)" maxlength="100" autocomplete="off"><button>Tìm</button></form>
+      <div id="findList"></div>
+    </div>
+    <div id="box"></div>
+    <button id="toBottom" type="button" hidden>↓ Tin mới nhất</button>
+    <div id="sug" hidden></div>
+    <div id="replyBar" hidden><div><b id="replyWho"></b><span id="replyText"></span></div><button id="replyX" type="button" class="ib" aria-label="Bỏ trả lời">✕</button></div>
+    <div id="preview" hidden></div>
+    <form id="form">
+      <button id="plusBtn" type="button" class="icon" title="Thêm" aria-label="Thêm tệp, vị trí, cuộc họp" aria-expanded="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></button>
+      <label class="icon mini" title="Gửi ảnh / video"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"/></svg><input id="file" type="file" accept="image/*,video/mp4,video/webm,video/quicktime" multiple hidden></label>
+      <button id="micBtn" type="button" class="icon mini" title="Tin nhắn thoại" aria-label="Ghi âm tin nhắn thoại"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mic"/></svg></button>
+      <button id="sugBtn" type="button" class="icon mini" title="Gợi ý câu trả lời" aria-label="Gợi ý câu trả lời"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg></button>
+      <div id="inputWrap"><textarea id="text" rows="1" placeholder="Nhập tin nhắn..." maxlength="1000"></textarea><button id="emoBtn" type="button" title="Biểu tượng cảm xúc" aria-label="Chọn biểu tượng cảm xúc" aria-expanded="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-smile"/></svg></button></div>
+      <button id="sendBtn" class="like" aria-label="Gửi thích"><svg class="i like" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-like"/></svg><svg class="i plane" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg></button>
+      <div id="plusMenu" class="pop" hidden>
+        <label><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-file"/></svg>Gửi tệp<input id="doc" type="file" multiple hidden></label>
+        <button id="geoBtn" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Chia sẻ vị trí</button>
+        <button id="playBtn" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-game"/></svg>Chơi game</button>
+        <button id="vbBtn" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Soát lỗi văn bản</button>
+        <button id="pollBtn" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-poll"/></svg>Tạo bình chọn</button>
+        <button id="meetBtn" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-date"/></svg>Gửi link họp Zoom</button>
+      </div>
+      <div id="emoPanel" class="pop" hidden></div>
+      <div id="recBar" hidden><i></i><b id="recTime">0:00</b><span id="recText">Đang ghi âm...</span><button id="recX" type="button" class="ghost sm">Hủy</button><button id="recSend" type="button" aria-label="Gửi tin nhắn thoại"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plane"/></svg></button></div>
+    </form>
+  </main>
+  <section id="feed" hidden>
+    <header class="bar"><button type="button" class="ib back" aria-label="Quay lại">‹</button><div class="ttl"><h2>Nhật ký</h2></div></header>
+    <div id="feedScroll"><div id="feedCol">
+      <form id="postForm" class="card">
+        <textarea id="postText" placeholder="Bạn đang nghĩ gì?" maxlength="2000"></textarea>
+        <div class="row">
+          <label class="ghost sm">🖼️ Ảnh / video<input id="postFile" type="file" accept="image/*,video/mp4,video/webm,video/quicktime" hidden></label>
+          <span id="postName" class="when grow"></span>
+          <button id="postSend">Đăng bài</button>
+        </div>
+        <p id="postMsg"></p>
+      </form>
+      <div id="posts" style="display:flex;flex-direction:column;gap:12px"></div>
+    </div></div>
+  </section>
+  <section id="info" hidden aria-label="Thông tin hội thoại">
+    <header class="bar"><div class="ttl"><h2>Thông tin hội thoại</h2></div><button id="infoX" type="button" class="ib" aria-label="Đóng">✕</button></header>
+    <div id="infoBody"></div>
+  </section>
+</div>
+<div id="fwd" class="modal" hidden>
+  <form id="fwForm">
+    <h3>Chuyển tiếp</h3>
+    <p id="fwWhat" class="fld"></p>
+    <div id="fwList" class="scroll"></div>
+    <p id="fwMsg" class="err"></p>
+    <button>Gửi</button>
+    <button id="fwX" type="button" class="ghost">Hủy</button>
+  </form>
+</div>
+<div id="vb" class="modal" hidden>
+  <form id="vbForm">
+    <h3 id="vbTitle">Soát lỗi văn bản hành chính</h3>
+    <div id="vbIn">
+      <p class="hint">Soát chính tả, viết hoa và thể thức theo Nghị định 30/2020/NĐ-CP. Chạy ngay trong app, không gửi nội dung ra ngoài.</p>
+      <label id="vbPick" class="ghost">📄 Chọn tệp Word<input id="vbFile" type="file" accept=".docx,.doc,.txt" hidden></label>
+      <label class="fld" for="vbText">Hoặc dán nội dung vào đây</label>
+      <textarea id="vbText" rows="7" maxlength="200000"></textarea>
+      <button id="vbRun">Soát lỗi</button>
+    </div>
+    <div id="vbOut" hidden>
+      <p id="vbSum" role="status"></p>
+      <div id="vbNotes"></div>
+      <div id="vbTabs"></div>
+      <div id="vbList"></div>
+      <p id="vbPickd" class="hint"></p>
+      <div id="vbActs"><button id="vbEdit" type="button">Sửa và gửi lại</button><button id="vbSend" type="button" class="ghost">Vẫn gửi bản gốc</button></div>
+      <div id="vbMore"><button id="vbCopy" type="button" class="ghost sm">Sao chép danh sách</button><button id="vbAI" type="button" class="ghost sm">✨ Nhờ AI đọc thêm</button></div>
+    </div>
+    <div id="vbEd" hidden>
+      <p id="vbEdSum" role="status"></p>
+      <details id="vbLeft"><summary></summary><ul></ul></details>
+      <p class="hint">Bấm vào đoạn nào để sửa đoạn đó. Nhấn Enter để thêm đoạn, xóa hết chữ là bỏ đoạn. Vạch xanh là đoạn đã thay đổi.</p>
+      <div id="vbPaper"></div>
+      <label id="vbOldL" class="chk"><input id="vbOld" type="checkbox"> Thu hồi bản cũ sau khi gửi</label>
+      <div id="vbEdActs"><button id="vbGo" type="button">Gửi bản đã sửa</button><button id="vbDown" type="button" class="ghost">Tải về</button><button id="vbBack" type="button" class="ghost">Quay lại</button></div>
+    </div>
+    <p id="vbMsg" class="err"></p>
+    <label id="vbAutoL" class="chk"><input id="vbAuto" type="checkbox"> Tự soát tệp Word và văn bản hành chính khi gửi</label>
+    <button id="vbX" type="button" class="ghost">Đóng</button>
+  </form>
+</div>
+<div id="poll" class="modal" hidden>
+  <form id="pollForm">
+    <h3>Tạo bình chọn</h3>
+    <label class="fld" for="pollQ">Câu hỏi</label><input id="pollQ" maxlength="200" required autocomplete="off">
+    <label class="fld" for="pollO">Các lựa chọn (mỗi dòng một lựa chọn)</label><textarea id="pollO" rows="5" maxlength="1000" required></textarea>
+    <label class="chk"><input id="pollM" type="checkbox"> Được chọn nhiều phương án</label>
+    <p id="pollMsg" class="err"></p>
+    <button>Tạo bình chọn</button>
+    <button id="pollX" type="button" class="ghost">Hủy</button>
+  </form>
+</div>
+<div id="profile" class="modal" hidden>
+  <form id="pform">
+    <h3 id="pTitle"></h3>
+    <div class="avEdit"><span id="pAv"></span><label id="pAvBtn" class="ghost sm">Đổi ảnh đại diện<input id="pAvFile" type="file" accept="image/*" hidden></label></div>
+    <label class="fld" for="pFull">Họ và tên</label><input id="pFull" maxlength="50">
+    <label class="fld" for="pPhone">Số điện thoại</label><input id="pPhone" type="tel" maxlength="16">
+    <label class="fld" for="pHome">Quê quán</label><input id="pHome" maxlength="60">
+    <label class="fld" for="pUnit">Đơn vị</label><input id="pUnit" maxlength="60">
+    <p id="pMsg"></p>
+    <button id="pSave">Lưu hồ sơ</button>
+    <div id="pPw" class="pw">
+      <h4>Đổi mật khẩu</h4>
+      <input id="pOld" type="password" placeholder="Mật khẩu hiện tại" maxlength="100" autocomplete="current-password">
+      <input id="pNew" type="password" placeholder="Mật khẩu mới (từ 8 ký tự, có chữ và số)" maxlength="100" autocomplete="new-password">
+      <button id="pChange" type="button" class="ghost">Đổi mật khẩu (đăng xuất thiết bị khác)</button>
+    </div>
+    <button id="pClose" type="button" class="ghost">Đóng</button>
+  </form>
+</div>
+<div id="group" class="modal" hidden>
+  <form id="gform">
+    <h3 id="gTitle"></h3>
+    <div class="avEdit" id="gAvRow" hidden><span id="gAv"></span><label id="gAvBtn" class="ghost sm">Đổi ảnh nhóm<input id="gAvFile" type="file" accept="image/*" hidden></label></div>
+    <label class="fld" for="gName">Tên nhóm</label><input id="gName" maxlength="40" autocomplete="off">
+    <h4 id="gSub"></h4>
+    <div id="gList"></div>
+    <p id="gMsg"></p>
+    <button id="gSave"></button>
+    <button id="gLeave" type="button" class="ghost danger">Rời nhóm</button>
+    <button id="gDelete" type="button" class="ghost danger">Giải tán nhóm</button>
+    <button id="gClose" type="button" class="ghost">Đóng</button>
+  </form>
+</div>
+<div id="admin" class="modal" hidden>
+  <form>
+    <h3>👑 Quản lý người dùng</h3>
+    <h4>Mã mời (gửi cho người muốn đăng ký)</h4>
+    <div class="row"><input id="aInvite" class="grow" maxlength="40" autocomplete="off" aria-label="Mã mời"><button id="aCopy" type="button" class="ghost sm">Sao chép</button></div>
+    <div class="row"><button id="aSaveInv" type="button" class="ghost sm">Lưu mã này</button><button id="aNewInv" type="button" class="ghost sm">Tạo mã ngẫu nhiên</button></div>
+    <h4>AI</h4>
+    <p class="fld">Dán key vào đây. App tự nhận ra key của hãng nào và thử luôn.</p>
+    <div class="row"><input id="aiKey" type="password" class="grow" placeholder="Dán key AI" maxlength="220" autocomplete="off"><button id="aiSave" type="button" class="ghost sm">Thêm</button></div>
+    <div id="aiKeys"></div>
+    <p id="aMsg"></p>
+    <div id="aList"></div>
+    <button id="aClose" type="button" class="ghost">Đóng</button>
+  </form>
+</div>
+<div id="rpw" class="modal" hidden>
+  <form id="rpwForm">
+    <h3>Cấp lại mật khẩu</h3>
+    <p class="fld">Tài khoản: <b id="rpwWho"></b></p>
+    <div id="rpwEdit">
+      <label class="fld" for="rpwNew">Mật khẩu mới (để trống thì app tự tạo)</label><input id="rpwNew" maxlength="100" autocomplete="off" placeholder="Tự tạo mật khẩu tạm">
+      <label class="chk"><input id="rpwForce" type="checkbox" checked> Bắt đổi mật khẩu khi đăng nhập (nên bật)</label>
+      <p class="fld">Người này sẽ bị đăng xuất khỏi mọi thiết bị, và được báo là quản trị viên đã đặt lại mật khẩu.</p>
+      <button>Đặt mật khẩu mới</button>
+      <button id="rpwCode" type="button" class="ghost">Hoặc cấp mã để họ tự đặt</button>
+    </div>
+    <div id="rpwDone" hidden>
+      <span id="rpwLabel" class="fld"></span>
+      <div class="row"><b id="rpwOut" class="code"></b><button id="rpwCopy" type="button" class="ghost sm">Sao chép</button></div>
+      <p id="rpwNote" class="fld"></p>
+    </div>
+    <p id="rpwMsg" class="err"></p>
+    <button id="rpwX" type="button" class="ghost">Đóng</button>
+  </form>
+</div>
+<div id="must" class="modal" hidden>
+  <form id="mustForm">
+    <h3>Đặt mật khẩu mới</h3>
+    <p class="fld">Quản trị viên vừa cấp lại mật khẩu cho bạn. Hãy đặt mật khẩu riêng để tiếp tục, chỉ mình bạn biết.</p>
+    <input id="mustNew" type="password" placeholder="Mật khẩu mới (từ 8 ký tự, có chữ và số)" maxlength="100" autocomplete="new-password" required>
+    <input id="mustNew2" type="password" placeholder="Nhập lại mật khẩu mới" maxlength="100" autocomplete="new-password" required>
+    <p id="mustMsg" class="err"></p>
+    <button>Lưu mật khẩu</button>
+    <button id="mustOut" type="button" class="ghost">Đăng xuất</button>
+  </form>
+</div>
+<div id="forgot" class="modal" hidden>
+  <form id="fform">
+    <h3>Cấp lại mật khẩu</h3>
+    <p class="sub">Quản trị viên sẽ cấp cho bạn một mã dùng một lần, hiệu lực 30 phút. Chủ web: dùng mã khôi phục trong tệp recovery.txt (trên Render: biến CHAT_RECOVERY).</p>
+    <label class="fld" for="fName">Tên đăng nhập</label><input id="fName" maxlength="20" autocomplete="username" required>
+    <button id="fReq" type="button" class="ghost">Gửi yêu cầu cấp mã tới quản trị viên</button>
+    <div class="pw">
+      <h4>Đã có mã cấp lại</h4>
+      <input id="fCode" placeholder="Mã cấp lại (ví dụ ABCD-EFGH)" maxlength="80" autocomplete="one-time-code" required>
+      <input id="fNew" type="password" placeholder="Mật khẩu mới (từ 8 ký tự, có chữ và số)" maxlength="100" autocomplete="new-password" required>
+      <input id="fNew2" type="password" placeholder="Nhập lại mật khẩu mới" maxlength="100" autocomplete="new-password" required>
+      <button>Đặt lại mật khẩu</button>
+    </div>
+    <p id="fMsg"></p>
+    <button id="fClose" type="button" class="ghost">Đóng</button>
+  </form>
+</div>
+<div id="meet" class="modal" hidden>
+  <form id="mform">
+    <h3>🎥 Tạo cuộc họp Zoom</h3>
+    <p class="sub">Tạo cuộc họp trong Zoom, sao chép link mời rồi dán vào đây. <a href="https://zoom.us/meeting/schedule" target="_blank" rel="noopener noreferrer">Mở Zoom để tạo →</a></p>
+    <label class="fld" for="mTitle">Tên cuộc họp</label><input id="mTitle" maxlength="80" required>
+    <label class="fld" for="mWhen">Thời gian (bỏ trống nếu họp ngay)</label><input id="mWhen" type="datetime-local">
+    <label class="fld" for="mLink">Link mời Zoom</label><input id="mLink" type="url" placeholder="https://zoom.us/j/123456789" maxlength="300" required autocomplete="off">
+    <label class="fld" for="mPass">Mật khẩu cuộc họp (nếu có)</label><input id="mPass" maxlength="30" autocomplete="off">
+    <p id="mMsg"></p>
+    <button>Gửi cuộc họp</button>
+    <button id="mClose" type="button" class="ghost">Hủy</button>
+  </form>
+</div>
+<div id="mapModal" class="modal" hidden>
+  <div id="mapBox">
+    <div id="mapTop"><b id="mapTitle"></b><button id="mapClose" type="button" class="ghost sm">✕ Đóng</button></div>
+    <div id="mapHost"></div>
+    <div id="mapBar">
+      <button id="mapZin" type="button" class="ghost sm">＋</button>
+      <button id="mapZout" type="button" class="ghost sm">－</button>
+      <button id="mapHome" type="button" class="ghost sm">📍 Về ghim</button>
+      <a id="mapGoogle" class="ghost sm" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+      <a id="mapOsm" class="ghost sm" target="_blank" rel="noopener noreferrer">OpenStreetMap ↗</a>
+      <button id="mapCopy" type="button" class="ghost sm">Sao chép tọa độ</button>
+    </div>
+    <small id="mapInfo"></small>
+  </div>
+</div>
+<div id="call" hidden>
+  <div id="callTop"><b id="callTitle"></b><span id="callCount"></span></div>
+  <div id="grid"></div>
+  <div id="callBar">
+    <button id="cMic" class="ghost">🎤 Mic: bật</button>
+    <button id="cCam" class="ghost">📷 Camera: bật</button>
+    <button id="cScr" class="ghost">🖥️ Chia sẻ màn hình</button>
+    <button id="cLeave">Rời phòng</button>
+  </div>
+</div>
+<div id="gpick" class="modal" hidden>
+  <form id="gpForm">
+    <h3>Trò chơi</h3>
+    <label class="fld" for="gpTo">Mời ở cuộc trò chuyện</label><select id="gpTo"></select>
+    <div id="gpList"></div>
+    <p class="fld">Chọn trò là vào phòng ngay, lời mời được gửi vào cuộc trò chuyện. Điểm chỉ để cho vui.</p>
+    <p id="gpMsg" class="err"></p>
+    <button id="gpX" type="button" class="ghost">Đóng</button>
+  </form>
+</div>
+<div id="game" hidden>
+  <div id="gmTop"><b id="gmTitle"></b><div id="gmPlayers"></div><button id="gmStart" type="button"></button><button id="gmQuit" type="button" class="ghost">Thoát</button></div>
+  <div id="gmStage"><canvas id="gmCanvas"></canvas><div id="gmCards" hidden></div><div id="gmNote" role="status"></div></div>
+  <div id="gmPad"></div>
+  <p id="gmHint"></p>
+</div>
+<div id="toasts"></div>
+<div id="lightbox" hidden><img alt=""></div>
+<script src="/web/app.js?v={{v}}"></script>
+<script src="/web/games.js?v={{v}}"></script>
+<script src="/web/vanban.js?v={{v}}"></script>
+</body>
+</html>

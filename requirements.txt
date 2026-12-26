@@ -1,1 +1,3 @@
-gunicorn
+# Chạy trên máy cá nhân không cần cài gì: app chỉ dùng thư viện chuẩn của Python (3.8 trở lên).
+# Dòng dưới chỉ dành cho máy chủ như Render.
+gunicorn==27.0.1

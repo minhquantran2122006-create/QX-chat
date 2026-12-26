@@ -1,0 +1,24 @@
+# Render đọc tệp này để tự dựng web: New > Blueprint > chọn kho mã này > Apply.
+services:
+  - type: web
+    name: qx-chat
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn wsgi:application
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: CHAT_RECOVERY        # mã đặt mật khẩu quản trị lần đầu và khi quên mật khẩu; xem trong tab Environment
+        generateValue: true
+      - key: CHAT_OWNER           # tên tài khoản quản trị, tối đa 20 ký tự
+        sync: false
+      - key: KHO_URL              # ví dụ https://s3.us-east-005.backblazeb2.com
+        sync: false
+      - key: KHO_BUCKET
+        sync: false
+      - key: KHO_KEY_ID
+        sync: false
+      - key: KHO_KEY
+        sync: false
