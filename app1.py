@@ -13,7 +13,7 @@ from wsgiref.simple_server import make_server, WSGIServer
 from kho import KhoError
 import chinh_ta, sua_van_ban, tienlen, van_ban
 
-APP_VERSION = "2026.12.26.3"       # số phiên bản: cap_nhat.py dùng để biết bản nào mới hơn
+APP_VERSION = "2026.12.27.1"       # số phiên bản: cap_nhat.py dùng để biết bản nào mới hơn
 LOCAL = False                     # True khi chạy trực tiếp trên máy (python app1.py): đặt mật khẩu quản trị lần đầu không cần mã
 WEB_DIR = Path(__file__).resolve().parent / "web"   # giao diện
 BASE = Path(os.environ.get("CHAT_DATA") or Path(__file__).resolve().parent)   # nơi lưu dữ liệu (mặc định: cạnh tệp này)
